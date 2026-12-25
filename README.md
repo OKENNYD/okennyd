@@ -1,59 +1,103 @@
-<h2 align="left">Hi 👋! My name is oyetade Kehinde and I'm a full stack web developer, from Nigeria.</h2>
+# Oyetade Kehinde (Okennyd)
 
-###
+\<h3 align="center">Software Engineer · Full-Stack Developer · Systems Architect\</h3>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Okennyd&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Okennyd&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+\<p align="center">   Building software, engineering systems, and turning complex ideas into practical products. \</p>
 
-###
+\<p align="center">   \<img src="[https://img.shields.io/badge/Location-Nigeria-0A66C2?style=flat-square](https://img.shields.io/badge/Location-Nigeria-0A66C2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Focus-Software%20Engineering-0A66C2?style=flat-square](https://img.shields.io/badge/Focus-Software%20Engineering-0A66C2?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Interests-System%20Design-0A66C2?style=flat-square](https://img.shields.io/badge/Interests-System%20Design-0A66C2?style=flat-square)" /> \</p>
 
-[![wakatime](https://wakatime.com/badge/github/OKENNYD/vensale.svg)](https://wakatime.com/badge/github/OKENNYD/vensale)
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain-wordmark.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original-wordmark.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-</div>
+### About Me
 
-###
+I'm Oyetade Kehinde, a software engineer from Nigeria interested in building scalable software products and designing systems that solve real-world problems.
 
-<div align="left">
-  <a href="https://youtube.com/@okennyd1?si=LHMVhOVJHevh9nQv" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://www.instagram.com/okennyd_/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="kehindeoyetade67@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/kehinde-oyetade-b438ab235?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+My work spans frontend and backend engineering, database architecture, desktop applications, developer tooling, and systems engineering.
 
-###
+I enjoy working beyond the application layer — understanding how systems communicate, how infrastructure is structured, and how software can be designed for reliability, performance, and scalability.
 
-<br clear="both">
+- Building full-stack applications and business software.
+- Designing backend architectures, APIs, and database systems.
+- Exploring systems programming with Rust.
+- Developing cross-platform applications with Tauri.
+- Interested in operating systems, distributed systems, and embedded technologies.
+- Building developer tools and open-source packages.
 
-<img src="https://raw.githubusercontent.com/Okennyd/Okennyd/output/snake.svg" alt="Snake animation" />
+### Technologies & Tools
 
-###
+**Languages**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,rust,html,css](https://skillicons.dev/icons?i=js,ts,rust,html,css)" />
+\</p>
+
+**Frontend Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap)" />
+\</p>
+
+**Backend & Databases**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis)" />
+\</p>
+
+**Systems & Infrastructure**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=rust,tauri,linux,docker,nginx,git,github](https://skillicons.dev/icons?i=rust,tauri,linux,docker,nginx,git,github)" />
+\</p>
+
+**Development Environment**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,postman,bash](https://skillicons.dev/icons?i=vscode,visualstudio,postman,bash)" />
+\</p>
+
+### Projects & Things I'm Building
+
+| Project        | Description                                                                                                                |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **Vensale**    | An ecommerce and retail management ecosystem combining marketplace functionality, POS, inventory, and business operations. |
+| **uroneOS**    | An operating system project exploring Linux kernel development, ROS 2, and custom Linux distributions.                     |
+| **KitDB**      | A developer-focused database package designed to simplify database connections, local storage, and data management.        |
+| **kitLicense** | A JavaScript licensing package for generating, verifying, and managing software licenses.                                  |
+
+### GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Okennyd&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Okennyd\&show_icons=true\&include_all_commits=true\&count_private=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Okennyd&layout=compact&langs_count=8&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Okennyd\&layout=compact\&langs_count=8\&theme=transparent\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Okennyd&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Okennyd\&theme=transparent\&hide_border=true)" />
+\</p>
+
+### Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/kehinde-oyetade-b438ab235/](https://www.linkedin.com/in/kehinde-oyetade-b438ab235/)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://youtube.com/@okennyd1](https://youtube.com/@okennyd1)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.instagram.com/okennyd\_/](https://www.instagram.com/okennyd_/)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:kehindeoyetade67\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Okennyd/Okennyd/output/snake.svg](https://raw.githubusercontent.com/Okennyd/Okennyd/output/snake.svg)" alt="Contribution snake animation" />
+\</p>
+
+\<p align="center">
+&#x20; \<i>Engineering ideas into reality.\</i>
+\</p>
